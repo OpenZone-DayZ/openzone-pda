@@ -42,7 +42,9 @@ the full set; the tags each item carries:
 | item | tags |
 |---|---|
 | OZ_PDA (3798436693) | Mod, Equipment, Mechanics |
-| OZ_PDA_VPP (3798436822) | Mod, Mechanics |
+
+Until 2026-12-02 the PDA's pages in VPP were an item of their own, OZ_PDA_VPP (3798436822);
+they are part of OZ_PDA now.
 
 The procedure and its reasons are written out in `openzone-radio/docs/publishing.md`.
 
