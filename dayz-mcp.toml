@@ -10,9 +10,11 @@
 name = "openzone-pda"
 
 [build]
-# КПК плюс необов'язкова вкладка «PDA» для адмінського вікна VPP -- окремим
-# pbo: у вкладки жорстка залежність від VPP і від вкладки ядра.
-mods = ["OpenZone_PDA", "OpenZone_PDA_VPP"]
+# КПК -- один pbo. Сторінки КПК у вікні OpenZone у VPP живуть у ньому ж
+# (scripts/5_Mission/VPP) і компілюються лише там, де завантажено VPP
+# (#ifdef AVPPAdminTools; requiredAddons на VPP немає). До 2026-12-02 це був
+# окремий pbo OpenZone_PDA_VPP із жорсткою залежністю від VPP.
+mods = ["OpenZone_PDA"]
 
 # The layout generator reads its tokens from the core REPOSITORY: design tokens
 # are a platform concern, so the series keeps one palette in one place and

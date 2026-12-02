@@ -27,7 +27,7 @@ on **any server and any map**, configured entirely from JSON.
 
 ## Requirements
 
-This repository ships two Workshop items.
+This repository ships one mod.
 
 **[OpenZone PDA](https://steamcommunity.com/sharedfiles/filedetails/?id=3798436693)**
 — the device itself. Requires:
@@ -38,21 +38,13 @@ This repository ships two Workshop items.
 The Discord bridge is optional. Without it the PDA works; the chat pages report that
 they are offline.
 
-**[OpenZone PDA VPP](https://steamcommunity.com/sharedfiles/filedetails/?id=3798436822)**
-— optional companion pbo: the PDA pane inside the OpenZone admin tab of VPP Admin
-Tools. Install only alongside all of:
-
-- OpenZone PDA (above)
-- [OpenZone Core](https://github.com/covalschi/openzone-core)
-- OpenZone Core VPP — the core's own VPP tab pbo, [Workshop item
-  3798436187](https://steamcommunity.com/sharedfiles/filedetails/?id=3798436187)
-- VPP Admin Tools
-
-Without all four the game refuses to load it.
+VPP Admin Tools is optional too. With it loaded, the PDA's pages appear in the
+OpenZone window of VPP; without it, that code is not compiled at all. Until 2026-12-02
+those pages were a second item, [OpenZone PDA VPP](https://steamcommunity.com/sharedfiles/filedetails/?id=3798436822).
 
 ## Status
 
-Early development. Both mods are published to the Steam Workshop (links above); the
+Early development. The mod is published to the Steam Workshop (link above); the
 items are not in the central economy — an admin has to spawn them.
 
 Working and exercised on a test server: the device itself (battery, power, PIN, lazy

@@ -22,7 +22,7 @@ FrameWidgetClass OZ_PdaVppHwHead {
    vexactsize 1
    priority 1
    text ""
-   font "OpenZone_VPP/gui/fonts/ozv_condt28"
+   font "OpenZone_Core/gui/fonts/ozv_condt28"
    "exact text" 1
    "exact text size" 14
    "text halign" left

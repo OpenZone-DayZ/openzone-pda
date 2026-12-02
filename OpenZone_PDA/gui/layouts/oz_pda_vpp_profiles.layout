@@ -63,7 +63,7 @@ FrameWidgetClass PdaProfPane {
      priority 2
      userID 68608
      text "#STR_OZ_PDA_VPP_PROF_TITLE"
-     font "OpenZone_VPP/gui/fonts/ozv_cond44"
+     font "OpenZone_Core/gui/fonts/ozv_cond44"
      "exact text" 1
      "exact text size" 27
      "text halign" left
@@ -82,7 +82,7 @@ FrameWidgetClass PdaProfPane {
      priority 3
      userID 68608
      text "#STR_OZ_PDA_VPP_PROF_SUB"
-     font "OpenZone_VPP/gui/fonts/ozv_sans28"
+     font "OpenZone_Core/gui/fonts/ozv_sans28"
      "exact text" 1
      "exact text size" 14
      "text halign" left
@@ -139,7 +139,7 @@ FrameWidgetClass PdaProfPane {
        vexactsize 1
        priority 3
        text "#STR_OZ_PDA_VPP_OPEN_PROF"
-       font "OpenZone_VPP/gui/fonts/ozv_sans28"
+       font "OpenZone_Core/gui/fonts/ozv_sans28"
        "exact text" 1
        "exact text size" 15
        "text halign" center
@@ -202,7 +202,7 @@ FrameWidgetClass PdaProfPane {
      userID 117760
      text ""
      style Default
-     font "OpenZone_VPP/gui/fonts/ozv_monofield14"
+     font "OpenZone_Core/gui/fonts/ozv_monofield14"
      "exact text" 1
      lines 30
     }
@@ -249,7 +249,7 @@ FrameWidgetClass PdaProfPane {
      priority 2
      userID 68608
      text ""
-     font "OpenZone_VPP/gui/fonts/ozv_sans28"
+     font "OpenZone_Core/gui/fonts/ozv_sans28"
      "exact text" 1
      "exact text size" 14
      "text halign" left
@@ -306,7 +306,7 @@ FrameWidgetClass PdaProfPane {
        vexactsize 1
        priority 3
        text "#STR_OZ_PDA_VPP_RELOAD"
-       font "OpenZone_VPP/gui/fonts/ozv_sans28"
+       font "OpenZone_Core/gui/fonts/ozv_sans28"
        "exact text" 1
        "exact text size" 15
        "text halign" center
@@ -352,7 +352,7 @@ FrameWidgetClass PdaProfPane {
        vexactsize 1
        priority 2
        text "#STR_OZ_PDA_VPP_APPLY"
-       font "OpenZone_VPP/gui/fonts/ozv_sansb28"
+       font "OpenZone_Core/gui/fonts/ozv_sansb28"
        "exact text" 1
        "exact text size" 16
        "text halign" center

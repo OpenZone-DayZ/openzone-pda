@@ -63,7 +63,7 @@ ButtonWidgetClass OZ_PdaVppHwRow {
      vexactsize 1
      priority 1
      text ""
-     font "OpenZone_VPP/gui/fonts/ozv_condb28"
+     font "OpenZone_Core/gui/fonts/ozv_condb28"
      "exact text" 1
      "exact text size" 15
      "text halign" center
@@ -83,7 +83,7 @@ ButtonWidgetClass OZ_PdaVppHwRow {
    vexactsize 1
    priority 4
    text ""
-   font "OpenZone_VPP/gui/fonts/ozv_sansm28"
+   font "OpenZone_Core/gui/fonts/ozv_sansm28"
    "exact text" 1
    "exact text size" 16
    "text halign" left
@@ -101,7 +101,7 @@ ButtonWidgetClass OZ_PdaVppHwRow {
    vexactsize 1
    priority 5
    text ""
-   font "OpenZone_VPP/gui/fonts/ozv_sans28"
+   font "OpenZone_Core/gui/fonts/ozv_sans28"
    "exact text" 1
    "exact text size" 13
    "text halign" left
@@ -119,7 +119,7 @@ ButtonWidgetClass OZ_PdaVppHwRow {
    vexactsize 1
    priority 6
    text ""
-   font "OpenZone_VPP/gui/fonts/ozv_sans28"
+   font "OpenZone_Core/gui/fonts/ozv_sans28"
    "exact text" 1
    "exact text size" 13
    "text halign" right

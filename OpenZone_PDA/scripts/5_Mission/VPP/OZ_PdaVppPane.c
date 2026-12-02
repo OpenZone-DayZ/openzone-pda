@@ -16,16 +16,17 @@
 // видалити запис, застосувати сирі профілі. «Так» вертається в OnConfirmed дією "pda:".
 // What a page says goes to the window's journal and its status bar (Hint).
 //
-// Гарди: NO_GUI -- сервер компілює Mission без UI; AVPPAdminTools і OpenZone_VPP --
-// імена класів CfgMods (їх авто-дефайнить рушій).
+// Гарди: NO_GUI -- сервер компілює Mission без UI; AVPPAdminTools -- ім'я класу CfgMods
+// самого VPP, яке рушій визначає, коли VPP завантажено: без VPP цей файл не
+// компілюється зовсім. Живе в самому КПК з 2026-12-02 (до того -- склейка
+// OpenZone_PDA_VPP).
 //
-// Члени цього шару починаються з Pda (поля -- m_Pda): той самий клас модифікує кожна
-// склейка, і ім'я, яке мають двоє, не компілюється. Імена віджетів теж унікальні на все
+// Члени цього шару починаються з Pda (поля -- m_Pda): той самий клас модифікує кожен
+// мод зі сторінками у вікні, і ім'я, яке мають двоє, не компілюється. Імена віджетів теж унікальні на все
 // вікно. Fields are declared bare and set in OnCreate (dayz-modding enforce-script.md,
 // field initialisers).
 
 #ifdef AVPPAdminTools
-#ifdef OpenZone_VPP
 #ifndef NO_GUI
 
 modded class OZ_VppAdminMenu
@@ -145,8 +146,8 @@ modded class OZ_VppAdminMenu
             Widget hwHost = m_PdaHwPane.FindAnyWidget("PdaHwListRows");
             if (hwHost)
             {
-                m_PdaHwHeads = new OZ_VppFlexRows(m_Flex, hwHost, "OpenZone_PDA_VPP/gui/layouts/oz_pda_vpp_hw_head.layout", "OZ_PdaVppHwHead", PDA_ROW_W, PDA_HEAD_H);
-                m_PdaHwRows  = new OZ_VppFlexRows(m_Flex, hwHost, "OpenZone_PDA_VPP/gui/layouts/oz_pda_vpp_hw_row.layout", "OZ_PdaVppHwRow", PDA_ROW_W, PDA_ROW_H);
+                m_PdaHwHeads = new OZ_VppFlexRows(m_Flex, hwHost, "OpenZone_PDA/gui/layouts/oz_pda_vpp_hw_head.layout", "OZ_PdaVppHwHead", PDA_ROW_W, PDA_HEAD_H);
+                m_PdaHwRows  = new OZ_VppFlexRows(m_Flex, hwHost, "OpenZone_PDA/gui/layouts/oz_pda_vpp_hw_row.layout", "OZ_PdaVppHwRow", PDA_ROW_W, PDA_ROW_H);
             }
             else
                 OZ_Log.Error("pda vpp page: the hardware list has no PdaHwListRows");
@@ -165,7 +166,7 @@ modded class OZ_VppAdminMenu
     // shows the newest.
     private Widget PdaAddPage(string id, string label, string layout, string rootName)
     {
-        string path = "OpenZone_PDA_VPP/gui/layouts/" + layout + ".layout";
+        string path = "OpenZone_PDA/gui/layouts/" + layout + ".layout";
         Widget pane = OZ_VppFlex.Create(path, M_SUB_WIDGET, rootName);
         if (!pane)
         {
@@ -1979,6 +1980,5 @@ modded class OZ_VppAdminMenu
     }
 }
 
-#endif
 #endif
 #endif

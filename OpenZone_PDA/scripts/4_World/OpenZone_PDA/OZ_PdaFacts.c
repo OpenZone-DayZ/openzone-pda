@@ -12,10 +12,10 @@ class OZ_PdaFacts : OZ_AdminFactsProvider
         card.Id = "pda";
         card.Name = "#STR_OZ_PDA_VPP_MOD";
 
-        // Pages in the window come with this repository's VPP glue; a server that loads
-        // no VPP has the card without them.
+        // The pages in the window compile where VPP is loaded (scripts/5_Mission/VPP); a
+        // server that loads no VPP has the card without them.
         card.Pages = 0;
-#ifdef OpenZone_PDA_VPP
+#ifdef AVPPAdminTools
         card.Pages = 1;
 #endif
 

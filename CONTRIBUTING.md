@@ -30,13 +30,13 @@ cannot be accepted. **GPL code in particular cannot go in.**
   `original` is Ukrainian, `english` is English, and the twelve remaining vanilla
   columns repeat `original`; the capital Ukrainian `І` is stored as the Latin `I`
   because no Metron font draws U+0406.
-- **`OpenZone_PDA/gui/layouts/*.layout` and `OpenZone_PDA_VPP/gui/layouts/*.layout`
-  files are generated, never hand-edited** -- with three named exceptions:
+- **`OpenZone_PDA/gui/layouts/*.layout` files are generated, never
+  hand-edited** -- with three named exceptions:
   `oz_pda_hud.layout`, `oz_pda_hud_edit.layout` and `oz_pda_hud_proxy.layout`
   (proportional layouts, hand-written on purpose, palette kept by hand). Every
   other layout of the PDA itself comes from `ui/OpenZone_PDA/*.json`; regenerate
   with the MCP's `layout_build` or `python -m dayz_mcp.layoutgen <root>` from
-  the generator repo. The VPP glue's pages are converted from the mockup's
+  the generator repo. The VPP pages (`oz_pda_vpp_*`) are converted from the mockup's
   HTML boards by the MCP's `layout_convert` (`ui/css2layout.json`; edit the
   board and convert again). Look at a UI change in both languages before
   calling it done.
@@ -60,8 +60,10 @@ cannot be accepted. **GPL code in particular cannot go in.**
   in `requiredAddons` by design — without the core the game refuses to load the PDA
   at all, and that is the platform decision of 2026-09-01, not an oversight.
   Everything else is an optional provider behind an `#ifdef` plus a runtime probe,
-  with a working fallback; VPP in particular is reached only from the separate
-  `OpenZone_PDA_VPP` pbo, which is why the PDA itself never mentions it.
+  with a working fallback. VPP in particular is reached only from
+  `OpenZone_PDA/scripts/5_Mission/VPP`, all of it under `#ifdef AVPPAdminTools`
+  and with no `requiredAddons` on VPP (since 2026-12-02; before, the separate
+  `OpenZone_PDA_VPP` pbo), so a server without VPP never compiles it.
 - **Never identify an item by inheritance from our own class.** Item classnames come
   from JSON so that admins can point the mod at items from any mod.
 - Every `.ps1` file must be saved as **UTF-8 with BOM**, or Windows PowerShell 5.1

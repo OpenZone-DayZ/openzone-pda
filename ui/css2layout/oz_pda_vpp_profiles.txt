@@ -1,9 +1,9 @@
-profiles: PdaProfiles.html -> OpenZone_PDA_VPP/gui/layouts/oz_pda_vpp_profiles.layout
+profiles: PdaProfiles.html -> OpenZone_PDA/gui/layouts/oz_pda_vpp_profiles.layout
 design size 1360 x 812, measured again one, two and three steps of 240 x 160 larger
 widgets: 24; 0 of them the browser re-flows as the page grows (the rule keeps them as designed)
 
 FILES
-  OpenZone_PDA_VPP/gui/layouts/oz_pda_vpp_profiles.layout
+  OpenZone_PDA/gui/layouts/oz_pda_vpp_profiles.layout
 
 NAMED WIDGETS OF THE PAGE (FindAnyWidget)
   BtnPdaProfOpen  ButtonWidget (parts: BtnPdaProfOpenEdge, BtnPdaProfOpenBg)

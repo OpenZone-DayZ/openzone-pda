@@ -3,7 +3,6 @@
 // series' docs).
 
 #ifdef AVPPAdminTools
-#ifdef OpenZone_VPP
 #ifndef NO_GUI
 
 modded class OZ_VppAdminMenu
@@ -18,6 +17,5 @@ modded class OZ_VppAdminMenu
     }
 }
 
-#endif
 #endif
 #endif
